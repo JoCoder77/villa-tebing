@@ -1,0 +1,21 @@
+{
+  "name": "tebing-villa",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A low poly cliffside villa in Bali to hang out in with friends",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource-variable/gabarito": "^6.0.0",
+    "chess.js": "^1.4.0",
+    "three": "^0.188.0",
+    "ws": "^8.23.4"
+  }
+}

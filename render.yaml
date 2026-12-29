@@ -1,0 +1,10 @@
+# Render setup. Free plan: one small server that sleeps after 15 quiet minutes.
+services:
+  - type: web
+    name: villa-tebing
+    runtime: node
+    plan: free
+    region: frankfurt # or singapore, oregon, ohio, virginia. Cannot be changed later.
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz

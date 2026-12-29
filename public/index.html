@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Villa Tebing</title>
+<meta name="description" content="Hang out with friends in a low poly villa on a Bali cliff.">
+<meta name="theme-color" content="#10211f">
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/style.css">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.js","three/addons/":"/vendor/three/examples/jsm/","chess.js":"/vendor/chess.js/chess.js"}}</script>
+</head>
+<body class="loading">
+<canvas id="view" tabindex="0" aria-label="3D view of the villa"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<div id="loader"><p>Opening the villa…</p></div>
+
+<form id="join" class="panel" autocomplete="off">
+  <header>
+    <h1>Villa Tebing</h1>
+    <p id="here">Nobody home yet. Be the first in.</p>
+  </header>
+  <label class="name">Your name
+    <input id="name" maxlength="18" required placeholder="What should we call you?" enterkeyhint="go">
+  </label>
+  <div id="tabs" role="tablist"></div>
+  <div id="options"></div>
+  <footer>
+    <button type="button" id="random" class="ghost">Surprise me</button>
+    <button type="submit" id="enter" class="primary">Enter the villa</button>
+  </footer>
+</form>
+
+<div id="hud" hidden>
+  <section id="cab" hidden><canvas aria-label="Game screen"></canvas><div id="boxbar"></div><div id="lobby" class="panel"></div><p id="cabnote" hidden></p><button id="cableave" class="ghost">Leave game</button><div id="pads"></div></section>
+  <div id="place"></div>
+  <nav id="bar">
+    <button id="b-time" title="Time and weather"><span id="clock">16:30</span></button>
+    <button id="b-people">People <b id="count">1</b></button>
+    <button id="b-look">Style</button>
+    <button id="b-menu">Menu</button>
+  </nav>
+  <button id="prompt" hidden><kbd>E</kbd><span></span></button>
+  <div id="piano" hidden></div>
+  <section id="chat">
+    <ol id="log" aria-live="polite"></ol>
+    <form id="say"><input id="msg" maxlength="160" placeholder="Press Enter to chat" enterkeyhint="send" aria-label="Chat message"></form>
+  </section>
+  <div id="emotes"></div>
+  <div id="stick" hidden><i></i></div>
+  <button id="jump" hidden>Jump</button>
+  <div id="speed" hidden></div>
+  <div id="laps" hidden><b id="lapnow">0.00</b><span id="lapinfo"></span><button id="go"><kbd>R</kbd>Start a race</button></div>
+  <div id="count3" hidden></div>
+  <div id="meter" hidden><i></i><b></b></div>
+  <p id="toast" role="status" hidden></p>
+</div>
+
+<aside id="drawer" class="panel" hidden></aside>
+<aside id="game" class="panel" hidden></aside>
+<aside id="pool" class="panel" hidden></aside>
+<div id="fade"></div>
+<div id="offline" hidden><p>Lost the connection. Getting you back in…</p></div>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>
